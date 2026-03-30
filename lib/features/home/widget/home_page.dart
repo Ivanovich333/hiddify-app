@@ -3,6 +3,8 @@ import 'package:gap/gap.dart';
 import 'package:hiddify/features/connection/model/connection_status.dart';
 import 'package:hiddify/features/connection/notifier/connection_notifier.dart';
 import 'package:hiddify/features/home/widget/connection_button.dart';
+import 'package:hiddify/features/home/widget/smart_routing_card.dart';
+import 'package:hiddify/features/home/widget/subscription_card.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 
 class HomePage extends HookConsumerWidget {
@@ -55,7 +57,11 @@ class HomePage extends HookConsumerWidget {
                   fontWeight: FontWeight.w500,
                 ),
               ),
-              const Spacer(flex: 3),
+              const Gap(24),
+              const SmartRoutingCard(),
+              const Gap(12),
+              const SubscriptionCard(),
+              const Spacer(flex: 1),
             ],
           ),
         ),
